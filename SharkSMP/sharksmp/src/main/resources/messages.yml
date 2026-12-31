@@ -1,0 +1,20 @@
+prefix: "&b[SHARK SMP] &r"
+no-permission: "&cKamu tidak punya izin."
+player-not-found: "&cPlayer tidak ditemukan."
+cooldown: "&cTunggu &e{time} &cdetik."
+wilderness: "&eKamu berada di Wilderness (PvP ON)."
+claim-protected: "&aKamu berada di land milik &e{owner}&a."
+claim-pvp-off: "&cPvP dimatikan di land ini."
+
+guide:
+  - "&b&lSHARK SMP"
+  - "&fJangan lupa ya &e/guide"
+  - "&fIP: &eSharkSMP.playwithbao.com"
+
+rules:
+  - "&b&lRULES SERVER"
+  - "&f1. Dilarang toxic"
+  - "&f2. Dilarang cheat"
+  - "&f3. Dilarang griefing di land orang"
+  - "&f4. Hormati sesama player"
+  - "&f5. Ikuti aturan chat"
