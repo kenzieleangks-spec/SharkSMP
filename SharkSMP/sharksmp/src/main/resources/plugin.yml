@@ -1,0 +1,6 @@
+name: SharkSMP
+version: 1.0.0
+main: com.sharksmp.SharkSMP
+api-version: '1.21.4'
+author: SharkSMP
+description: SharkSMP - 21 Fitur
