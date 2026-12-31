@@ -1,0 +1,43 @@
+server:
+  ip: "SharkSMP.playwithbao.com"
+
+join-leave:
+  enabled: false
+  join: "&a[+] &f{player} joined"
+  leave: "&c[-] &f{player} left"
+
+chat:
+  cooldown-seconds: 2
+
+quest:
+  daily-max: 20
+  reset-hour: 0
+
+claim:
+  max-chunks: 50
+  golden-shovel: true
+  pvp-off-in-claim: true
+
+chatgames:
+  interval-minutes: 5
+  answer-cooldown-seconds: 15
+
+tpa:
+  cooldown-seconds: 2
+
+home:
+  max: 10
+
+team:
+  max-members: 10
+  friendly-fire: false
+
+vault:
+  slots: 54
+  count: 1
+
+nv:
+  duration-hours: 24
+
+kit:
+  golden-shovel-name: "&6Golden Shovel"
